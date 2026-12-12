@@ -1,0 +1,20 @@
+# Python temporary files and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Large model checkpoints and archives
+*.safetensors
+*.bin
+*.zip
+*.part
+checkpoint-*/
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log

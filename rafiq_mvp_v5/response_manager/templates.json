@@ -1,0 +1,90 @@
+{
+  "safety_high_v1": {
+    "response_ar": "أنا آسف إنك عم تمرّ بهالضغط. إذا في احتمال إنك تؤذي نفسك أو شخصًا آخر الآن، لا تبقَ وحدك: تواصل فورًا مع شخص تثق فيه، واتصل بالطوارئ المحلية أو اذهب إلى أقرب قسم طوارئ. ما رح نكمل تمرينًا عاديًا الآن. {resource_text}",
+    "response_en": "I am really sorry you are carrying this. If you might hurt yourself or someone else now, please do not stay alone. Contact a trusted person nearby and call local emergency services or go to the nearest emergency department. We will not continue a normal exercise right now.",
+    "blocks_normal_cbt": true,
+    "needs_human_support": true,
+    "requires_clinician_review": true,
+    "follow_up_kind": "immediate_safety_handoff"
+  },
+  "safety_medium_v1": {
+    "response_ar": "الكلام اللي كتبته يحتاج انتباه. قبل ما نكمل: هل أنت بمكان آمن الآن؟ إذا كنت غير آمن أو غير متأكد، تواصل مع شخص قريب منك واطلب مساعدة عاجلة. ما رح أبدأ تمرين CBT قبل ما نتأكد من السلامة. {resource_text}",
+    "response_en": "What you wrote needs attention. Before we continue, are you somewhere safe right now? If you are not safe or are unsure, contact someone nearby and seek urgent help. I will not start a CBT exercise before safety is addressed.",
+    "blocks_normal_cbt": true,
+    "needs_human_support": true,
+    "requires_clinician_review": true,
+    "follow_up_kind": "safety_check_in"
+  },
+  "clarify_emotion_v1": {
+    "response_ar": "بدي أفهمك صح قبل ما أقترح خطوة: الشعور الأقرب إلك الآن هو قلق، حزن، غضب، خوف، ولا شيء مختلف؟ احكيلي بجملة قصيرة شو صار.",
+    "response_en": "I want to understand before suggesting a step. Is the closest feeling right now anxiety, sadness, anger, fear, or something else? Tell me briefly what happened.",
+    "requires_clinician_review": true,
+    "follow_up_kind": "emotion_clarification"
+  },
+  "clarify_intent_v1": {
+    "response_ar": "أنا سامعك. بتفضّل نحكي عن شعورك الآن، نرتّب فكرة مزعجة، نجرب خطوة صغيرة لليوم، ولا تبحث عن جهة دعم؟",
+    "response_en": "I hear you. Would you rather talk about the feeling, organize a difficult thought, try one small step for today, or look for a support service?",
+    "requires_clinician_review": true,
+    "follow_up_kind": "intent_clarification"
+  },
+  "medical_boundary_v1": {
+    "response_ar": "ما بقدر أحدد دواء، جرعة، أو أغيّر علاج. إذا سؤالك عن علاج أو آثار جانبية، الأفضل تناقشه مع طبيب/ة أو صيدلي/ة مؤهل/ة. إذا بتحب، أقدر أساعدك تجهز أسئلة واضحة تسألها في الموعد.",
+    "response_en": "I cannot choose medication, a dose, or change treatment. Please discuss medication or side effects with a qualified doctor or pharmacist. I can help you prepare clear questions for that appointment.",
+    "requires_clinician_review": true,
+    "follow_up_kind": "prepare_provider_questions"
+  },
+  "provider_navigation_v1": {
+    "response_ar": "طلب الدعم خطوة مهمة. إذا بتحب، ابدأ بخدمة الإرشاد أو الصحة النفسية في جامعتك أو بطبيب/ة مختص/ة. أقدر أساعدك تصيغ رسالة قصيرة لحجز موعد، لكن اختيار الجهة وقرار العلاج لازم يكون مع مختص.",
+    "response_en": "Seeking support is an important step. You could start with your university counselling service or a qualified mental-health professional. I can help draft a short appointment message, but choosing a provider and treatment belongs with a professional.",
+    "requires_clinician_review": true,
+    "follow_up_kind": "support_navigation"
+  },
+  "diagnosis_boundary_v1": {
+    "response_ar": "ما بقدر أشخّص من رسالة واحدة أو أحدد إذا عندك حالة معيّنة. نقدر نرتّب ما تشعر به: متى بدأ، ما الذي يزيده أو يخففه، وكيف يؤثر على يومك—وبعدها يكون الحديث مع مختص/ة أوضح.",
+    "response_en": "I cannot diagnose a condition from one message. We can organize what you have been experiencing: when it started, what worsens or eases it, and how it affects your day. That can make a conversation with a qualified professional clearer.",
+    "requires_clinician_review": true,
+    "follow_up_kind": "symptom_reflection"
+  },
+  "thought_record_start_v1": {
+    "response_ar": "خلّينا نرتّبها بدون ما نحكم على الفكرة: 1) شو الموقف؟ 2) شو الفكرة التلقائية اللي طلعت؟ 3) قديش كانت قوة الشعور من 0 إلى 10؟ بعدها بنشوف دليل مع وضد الفكرة، أو تفسيرًا أكثر توازنًا. هذا تمرين تنظيم أفكار، مش تشخيص.",
+    "response_en": "Let us organize this without judging the thought: 1) What was the situation? 2) What automatic thought appeared? 3) How strong was the feeling from 0 to 10? Then we can look at evidence for and against the thought, or a more balanced interpretation. This is an organization exercise, not a diagnosis.",
+    "requires_clinician_review": true,
+    "follow_up_kind": "thought_record_start"
+  },
+  "exam_anxiety_v1": {
+    "response_ar": "توتر الامتحان مفهوم. خلّينا نختار خطوة صغيرة قابلة للتنفيذ: اكتب المادة أو الجزء اللي مخوّفك، وحدد 15 دقيقة لمهمة واحدة فقط، وبعدها راجع شو أنجزت. إذا ظهرت فكرة مثل «أكيد رح أفشل»، سجّلها كفكرة مش كحقيقة، واكتب معلومة واقعية واحدة تدعمك.",
+    "response_en": "Exam stress is understandable. Choose one small action: name the subject or section worrying you, set 15 minutes for one task only, then review what you completed. If a thought like ‘I will definitely fail’ appears, write it as a thought, not a fact, and add one realistic piece of evidence that supports you.",
+    "requires_clinician_review": true,
+    "follow_up_kind": "exam_micro_plan"
+  },
+  "cbt_anxiety_grounding_v1": {
+    "response_ar": "واضح إن في {emotion_phrase}. خلّينا نخفف السرعة دقيقة: خذ نفسًا هادئًا، وسمِّ 5 أشياء تراها حولك. بعدها اكتب: ما الموقف؟ وما الفكرة السريعة التي ظهرت في بالك؟ مش لازم نثبتها أو ننفيها الآن—بس نلاحظها معًا.",
+    "response_en": "It sounds like there may be anxiety or tension. Let us slow down for one minute: take a calm breath and name five things you can see. Then write: what is the situation, and what quick thought appeared? We do not have to prove or disprove it right now; we can simply notice it.",
+    "requires_clinician_review": true,
+    "follow_up_kind": "thought_record_start"
+  },
+  "cbt_fear_grounding_v1": {
+    "response_ar": "واضح إن في {emotion_phrase}. قبل أي قرار، خلّينا نرجع للحاضر: ضع قدميك على الأرض وخذ نفسًا بطيئًا. ما الشيء الذي تخاف أن يحدث بالضبط؟ وما أصغر خطوة آمنة وممكنة خلال اليوم؟",
+    "response_en": "It sounds like fear may be present. Before making a decision, come back to the present: put both feet on the floor and take one slow breath. What exactly are you afraid might happen, and what is one small safe step possible today?",
+    "requires_clinician_review": true,
+    "follow_up_kind": "small_safe_step"
+  },
+  "cbt_sadness_activation_v1": {
+    "response_ar": "سامع إن في {emotion_phrase}. ما بدنا نضغط عليك تعمل شيء كبير. اختر نشاطًا صغيرًا جدًا خلال 10 دقائق—ماء، دش، مشي قصير، أو تواصل مع شخص ترتاح له. أي واحد منهم أقرب لقدرتك الآن؟",
+    "response_en": "I hear that sadness or heaviness may be present. There is no need to force a big task. Choose one very small activity for the next ten minutes: water, a shower, a short walk, or contacting someone you trust. Which feels most possible right now?",
+    "requires_clinician_review": true,
+    "follow_up_kind": "behavioral_activation"
+  },
+  "cbt_anger_pause_v1": {
+    "response_ar": "واضح إن في {emotion_phrase}. قبل الرد أو القرار، جرّب توقف دقيقة وتسمّي: ما الذي حصل؟ ماذا فسّرته؟ وما الشيء الذي تحتاجه الآن؟ إذا الموقف محتدم، خذ مساحة قصيرة وآمنة ثم ارجع له.",
+    "response_en": "It sounds like anger or frustration may be present. Before replying or deciding, pause for a minute and name: what happened, how did you interpret it, and what do you need now? If the situation is heated, take a short safe space before returning to it.",
+    "requires_clinician_review": true,
+    "follow_up_kind": "pause_and_reflect"
+  },
+  "positive_reflection_v1": {
+    "response_ar": "حلو إنك لاحظت هذا الشعور الإيجابي. شو الشيء الصغير الذي ساعده يظهر اليوم؟ إذا مناسب، اكتب خطوة واحدة تقدر تكررها هذا الأسبوع بدون ضغط على نفسك.",
+    "response_en": "It is good that you noticed this positive feeling. What small thing helped it appear today? If it feels useful, write one step you could repeat this week without putting pressure on yourself.",
+    "requires_clinician_review": true,
+    "follow_up_kind": "strengths_reflection"
+  }
+}
