@@ -1,0 +1,19 @@
+import React from 'react';
+import { Alert, Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { COLORS } from '../theme/colors';
+import { SUPPORT_FACILITY } from '../config/supportFacility';
+
+export default function SafetySupportScreen({ onBack }) {
+ const configured=SUPPORT_FACILITY.configured && (SUPPORT_FACILITY.phone||SUPPORT_FACILITY.email||SUPPORT_FACILITY.referralUrl);
+ const open=async(url)=>{try{await Linking.openURL(url);}catch(e){Alert.alert('Unable to open link','Please use your phone or browser directly.');}};
+ return <View style={s.screen}><ScrollView contentContainerStyle={s.content}>
+  <Pressable onPress={onBack}><Text style={s.back}>‹ Back</Text></Pressable>
+  <Text style={s.eyebrow}>SUPPORT AT BZU</Text><Text style={s.title}>You deserve support.</Text>
+  <Text style={s.body}>If things feel overwhelming, you do not have to manage them alone. This page is a starting point for finding human support.</Text>
+  <View style={s.card}><Text style={s.cardTitle}>If you may be in immediate danger</Text><Text style={s.body}>Contact your local emergency service now or go to the nearest emergency department. If possible, tell a trusted person nearby and ask them to stay with you. Rafiq is not an emergency service.</Text></View>
+  <View style={s.card}><Text style={s.cardTitle}>BZU student support contact</Text>{configured?<><Text style={s.facility}>{SUPPORT_FACILITY.name}</Text>{SUPPORT_FACILITY.address?<Text style={s.body}>{SUPPORT_FACILITY.address}</Text>:null}{SUPPORT_FACILITY.hours?<Text style={s.body}>Hours: {SUPPORT_FACILITY.hours}</Text>:null}{SUPPORT_FACILITY.phone?<Pressable style={s.button} onPress={()=>open(`tel:${SUPPORT_FACILITY.phone}`)}><Text style={s.buttonText}>Call support</Text></Pressable>:null}{SUPPORT_FACILITY.email?<Pressable style={s.button} onPress={()=>open(`mailto:${SUPPORT_FACILITY.email}`)}><Text style={s.buttonText}>Email support</Text></Pressable>:null}{SUPPORT_FACILITY.referralUrl?<Pressable style={s.button} onPress={()=>open(SUPPORT_FACILITY.referralUrl)}><Text style={s.buttonText}>Open support page</Text></Pressable>:null}</>:<><Text style={s.body}>Contact details are intentionally not configured yet. They will be added after confirmation with the BZU doctor / support team.</Text><Text style={s.pending}>No referral is sent and no one has been contacted from this screen.</Text></>}</View>
+  <View style={s.card}><Text style={s.cardTitle}>A small next step</Text><Text style={s.body}>If reaching out feels difficult, consider telling someone you trust: “I’m having a hard time and I don’t want to be alone with it. Can you stay with me or help me find support?”</Text></View>
+  <Text style={s.disclaimer}>This is general guidance, not a diagnosis or a substitute for professional care. Your check-in answers are not automatically shared with anyone.</Text>
+ </ScrollView></View>;
+}
+const s=StyleSheet.create({screen:{flex:1,backgroundColor:COLORS.ivory},content:{padding:20,paddingBottom:36},back:{fontSize:12,color:COLORS.teal,fontWeight:'700',paddingVertical:9},eyebrow:{fontSize:9,letterSpacing:1.3,color:COLORS.teal,fontWeight:'800',marginTop:9},title:{fontSize:29,color:COLORS.ink,fontWeight:'800',marginTop:6},body:{fontSize:11,lineHeight:18,color:COLORS.muted,marginTop:7},card:{backgroundColor:COLORS.white,borderWidth:1,borderColor:COLORS.border,borderRadius:16,padding:15,marginTop:13},cardTitle:{fontSize:14,color:COLORS.ink,fontWeight:'800'},facility:{fontSize:12,color:COLORS.teal,fontWeight:'700',marginTop:9},pending:{fontSize:10,lineHeight:16,color:'#9A5148',marginTop:9},button:{backgroundColor:COLORS.teal,padding:12,borderRadius:10,alignItems:'center',marginTop:9},buttonText:{color:COLORS.white,fontSize:10,fontWeight:'800'},disclaimer:{fontSize:9,lineHeight:14,color:COLORS.muted,marginTop:14}});

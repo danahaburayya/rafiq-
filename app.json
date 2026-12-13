@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Rafiq",
+    "slug": "rafiq-mobile",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/rafiq-app-icon.png",
+        "backgroundColor": "#2F746B"
+      }
+    },
+    "sdkVersion": "58.0.0",
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#2F746B",
+          "defaultChannel": "default"
+        }
+      ]
+    ],
+    "description": "A student wellbeing and academic companion for Birzeit University students."
+  }
+}
